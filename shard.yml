@@ -1,0 +1,10 @@
+name: ara4767
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Classical Tragedy Chronicler — classical tragedy chronicler with timeline, milestones, notes and retrospective (ARA 4767, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4767:
+    main: src/main.cr
